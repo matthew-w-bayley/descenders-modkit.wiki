@@ -1,0 +1,1 @@
+To ask for further assistance, please go to discord.gg/descenders
