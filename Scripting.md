@@ -18,14 +18,15 @@ Some of these are also described in the [Descenders Modding Guide](https://mod.i
 ### `State_ReplayBrowser`
 - This is a gameobject that is enabled in the scene when the player is currently in replay mode
 - This can be detected and used to stop certain scripts when in replay mode
-### `UI_Pause`, `UI_Options`, `UI_OptionsGameplay`, `UI_OptionsVideo`, `UI_OptionsAudio`, `UI_OptionsKeyBindings`, `UI_OptionsLanguages`
-- Each of these gameobjects represents a particular section of the UI menu
+### Pause Menu Detection
+- `UI_Pause`, `UI_Options`, `UI_OptionsGameplay`, `UI_OptionsVideo`, `UI_OptionsAudio`, `UI_OptionsKeyBindings`, `UI_OptionsLanguages` - Each of these gameobjects represents a particular section of the UI menu
 - When one of these gameobjects is active, the user is in the pause menu
 ### Getting the Player's Team
+incomplete
 ### Stopping the player
 `PlayerHuman.SendMessage("SetVelocity", Vector3.zero);`
 ### Snapping the Camera
-``
+incomplete
 ### Bail the player
 There is a public function on `Player_Human`, `Bail()`.
 Call this function with `GameObject.Find("Player_Human").SendMessage("Bail()")`
@@ -38,9 +39,10 @@ public class YourClass : ModBehaviour // inherit from ModBehaviour instead of Mo
 {
     public void Update(){
         // keep bailing the player
-        GameObject.Find("Player_Human").SendMessage("Bail()")
+        GameObject.Find("Player_Human").SendMessage("Bail()");
     }
 }
 ```
+This script should be attached to a gameobject and you're dandy.
 
 # Scripting outside of Unity
