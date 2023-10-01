@@ -23,8 +23,8 @@ Chances are you've got multiple scenes in your project. Descenders likes only on
 1. Press "Scene" (this will show all of the scenes in your Project)
 1. Delete the Scene(s) you are not using 
 
-
-### 
+### What font does Descenders use?
+[Share Tech Mono Regular](https://fonts.google.com/specimen/Share+Tech+Mono)
 
 ### I have red errors / incompatible scripts
 __If these scripts are important__
