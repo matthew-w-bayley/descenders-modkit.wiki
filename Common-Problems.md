@@ -32,6 +32,10 @@ __If these scripts are important__
 - Find the text in the script that says "MonoBehaviour"
 - Change this text to "ModBehaviour"
 
+## Startline isn't working properly?
+- Reimport the ModTool package
+
+
 __If you don't know what these scripts are and don't think they're important__
 - In your Project Tab in Unity, find the search bar (the bar with the magnifying glass)
 - Click on the button immediately to the right of this
