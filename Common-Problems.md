@@ -32,7 +32,10 @@ __If these scripts are important__
 - Find the text in the script that says "MonoBehaviour"
 - Change this text to "ModBehaviour"
 
-## Startline isn't working properly?
+### Camera is high above the rider but still moves?
+Items in your scene may be below y=0 (i.e. negative). Press CTRL-A and move all objects above y=0.
+
+### Startline isn't working properly?
 - Reimport the ModTool package
 
 
