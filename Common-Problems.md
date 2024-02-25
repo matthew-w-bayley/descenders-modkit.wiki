@@ -26,6 +26,12 @@ There are a number of reasons this could happen
 - Corrupt ModTool - reimport the ModTool (or all assets at Assets>Reimport all)
 
 ### I have red errors / incompatible scripts
+__If non are important (you're not using any)__
+- In your Project Tab in Unity, find the search bar (the bar with the magnifying glass)
+- Click on the button immediately to the right of this
+- Press "Script" (this will show all of the scripts in your Project)
+- **Delete *all* scripts that have the C# symbol on them** (do not delete them if they have nondescript text - those are important for the Mod Exporter)
+
 __If these scripts are important__
 - Double click on the script in the project tab in Unity
 - paste "using ModTool.Interface;" at the very top of the script
