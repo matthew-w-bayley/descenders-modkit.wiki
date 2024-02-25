@@ -51,6 +51,14 @@ Items in your scene may be below y=0 (i.e. negative). Press CTRL-A and move all 
 ### Startline isn't working properly?
 - Reimport the ModTool package
 
+### When I load up the map, it says unauthorized modifications detected!
+- This usually happens when a game is pirated.
+- This can also occur when you play the game in offline mode, or occasionally when launching from a desktop shortcut instead of the steam app.
+- This can also occur if your name is "descender", "goldberg", "skidrow", or "player", you must change your name as these names are associated with common priated game distros.
+
+### I'm fall through the map when I join
+1. Check if you have multiple scenes. If you have the Modkit in Unity, you can do `Tools > ModTool > Proper Verify` to check this.
+2. Check if your gameobjects have mesh colliders on them - if they don't, you're player will go through them. Refer to a [descenders mapping guide](https://mod.io/g/descenders/r/descenders-modding-guide) or unity tutorial if you don't know how to do this.
 
 __If you don't know what these scripts are and don't think they're important__
 - In your Project Tab in Unity, find the search bar (the bar with the magnifying glass)
