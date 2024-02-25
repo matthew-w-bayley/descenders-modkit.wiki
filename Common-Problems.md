@@ -26,7 +26,7 @@ There are a number of reasons this could happen
 - Corrupt ModTool - reimport the ModTool (or all assets at Assets>Reimport all)
 
 ### I have red errors / incompatible scripts
-__If non are important (you're not using any)__
+__If no scripts are important (you're not using any)__
 - In your Project Tab in Unity, find the search bar (the bar with the magnifying glass)
 - Click on the button immediately to the right of this
 - Press "Script" (this will show all of the scripts in your Project)
