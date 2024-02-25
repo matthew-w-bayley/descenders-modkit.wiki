@@ -27,10 +27,17 @@ There are a number of reasons this could happen
 
 ### I have red errors / incompatible scripts
 __If no scripts are important (you're not using any)__
-- In your Project Tab in Unity, find the search bar (the bar with the magnifying glass)
-- Click on the button immediately to the right of this
-- Press "Script" (this will show all of the scripts in your Project)
-- **Delete *all* scripts that have the C# symbol on them** (do not delete them if they have nondescript text - those are important for the Mod Exporter)
+1. In your **Project Tab** in Unity, click the "search by type" icon
+
+![image](https://github.com/nohumanman/descenders-modkit/assets/66914478/cfbb5472-0038-4d14-a8a4-3193582bfe05)
+
+2. Press "Script" (this will show all of the scripts in your Project)
+
+![image](https://github.com/nohumanman/descenders-modkit/assets/66914478/2639150a-1f85-4202-b2ad-6e2ebe298f5f)
+
+3. **Delete *all* scripts that have the C# symbol on them** (do not delete them if they have nondescript text - those are important for the Mod Exporter)
+
+![image](https://github.com/nohumanman/descenders-modkit/assets/66914478/e92326a6-195f-4cc6-8e7e-c20346d1d5b1)
 
 __If these scripts are important__
 - Double click on the script in the project tab in Unity
