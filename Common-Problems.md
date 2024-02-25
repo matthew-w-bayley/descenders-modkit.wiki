@@ -59,6 +59,7 @@ Items in your scene may be below y=0 (i.e. negative). Press CTRL-A and move all 
 ### I'm fall through the map when I join
 1. Check if you have multiple scenes. If you have the Modkit in Unity, you can do `Tools > ModTool > Proper Verify` to check this.
 2. Check if your gameobjects have mesh colliders on them - if they don't, you're player will go through them. Refer to a [descenders mapping guide](https://mod.io/g/descenders/r/descenders-modding-guide) or unity tutorial if you don't know how to do this.
+3. This can also be caused by the same issues as when the [map is infinitely unpacking](#map-is-infinitely-unpacking), so follow further steps there.
 
 __If you don't know what these scripts are and don't think they're important__
 - In your Project Tab in Unity, find the search bar (the bar with the magnifying glass)
