@@ -19,7 +19,7 @@ Chances are you've got multiple scenes in your project. Descenders likes only on
 
 ### Map is infinitely unpacking
 There are a number of reasons this could happen
-- Special characters - no special characters are allowed in the mod name, descripion, or version number.
+- Special characters - no special characters are allowed in the mod name, descripion, or version number. This includes characters like `.`, `=`, `-`.
 - Extra scenes - see 'When I load up my map I load into a completely different map'
 - Incompatible assets - make a backup and remove assets slowly until export works
 - Incompatible scripts - see 'incompatible scripts'
