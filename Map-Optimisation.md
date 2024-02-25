@@ -1,1 +1,1 @@
-**How to reduce the build size of your map**
+# How to reduce the build size of your map
