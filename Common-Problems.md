@@ -11,11 +11,13 @@ Yellow warnings are fine, you can export with them. They might cause slight perf
 ### I keep glitching into the terrain in Unity
 click on the terrain and then click `f` - that should fix it.
 
-### When I load up my map I load into a completely different map
+### When I load up my map I load into a completely different map / falling through sky
 Chances are you've got multiple scenes in your project. Descenders likes only one Scene.
 1. Go to your Project Tab in Unity, find the search bar (the bar with the magnifying glass)
 1. Press "Scene" (this will show all of the scenes in your Project)
 1. Delete the Scene(s) you are not using 
+
+Note: there is a small chance this is caused by a long scene name, but this is unconfirmed.
 
 ### Map is infinitely unpacking
 There are a number of reasons this could happen
