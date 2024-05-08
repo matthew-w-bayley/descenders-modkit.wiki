@@ -12,3 +12,10 @@ Most of the time, you need `Scenes` and `Code` enabled in the content on your mo
 
 ### What font does Descenders use?
 [Share Tech Mono Regular](https://fonts.google.com/specimen/Share+Tech+Mono)
+
+### How do I view my output log?
+On windows:
+1. Press `WIN-R`
+2. Paste `%appdata%/../LocalLow/RageSquid/Descenders` into the text field
+3. Press OK
+4. A folder will open that contains `output_log.txt`
