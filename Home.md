@@ -1,4 +1,5 @@
 # Welcome to the descenders-modding wiki!
+For inital installation instructions, go to [Installation instructions](Installing).
 
 ## Here you can find
 - [Solutions to Common Problems](Common-Problems)
