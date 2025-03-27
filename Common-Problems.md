@@ -68,3 +68,10 @@ __If you don't know what these scripts are and don't think they're important__
 - Click on the button immediately to the right of this
 - Press "Script" (this will show all of the scripts in your Project)
 - Delete all scripts that have the C# symbol on them (do not delete them if they have nondescript text - those are important for the Mod Exporter)
+
+### Where do I find my output log?
+Your output log can be found in the folder:
+```
+%appdata%/../LocalLow/RageSquid/Descenders
+```
+as `output_log.txt`
