@@ -45,4 +45,8 @@ public class YourClass : ModBehaviour // inherit from ModBehaviour instead of Mo
 ```
 This script should be attached to a gameobject and you're dandy.
 
+## Reloading assemblies
+
+When you load a mod in descenders, it loads the assemblies for it. These assemblies are never unloaded, as such, they are cached in the game. This means that if you update code in a unity project and re-export using the same version number, the game will load the previously cached assembly.
+
 # Scripting outside of Unity
